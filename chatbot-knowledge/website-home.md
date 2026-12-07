@@ -14,7 +14,7 @@ Bespoke AI. Doing one automation at a time.
 
 When your CRM, ERP and older databases don't agree, we build reliable, auditable integrations that make them work and talk together.
 
-I'm Karl Nolan. Bespoke AI is my software and automation company in Limerick city. We pick the one manual process your team does by hand every day, automate it into the systems you already run, and test it before you rely on it.
+I'm Karl Nolan. Bespoke AI Engineering is my software and automation company in Limerick city. We pick the one manual process your team does by hand every day, automate it into the systems you already run, and test it before you rely on it.
 
 [Book a Discovery Call](https://www.bespoke-ai.ie/#discovery-call)
 

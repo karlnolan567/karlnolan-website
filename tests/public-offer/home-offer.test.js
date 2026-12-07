@@ -200,7 +200,7 @@ describe('one voice: "we" for the business, "I" only for Karl personally', () =>
   // Personal passages that stay first person singular.
   function stripPersonal(src) {
     return src
-      .replace(/I'm Karl Nolan\. Bespoke AI is my software and automation company in Limerick city\./g, '')
+      .replace(/I'm Karl Nolan\. Bespoke AI Engineering is my software and automation company in Limerick city\./g, '')
       .replace(/<article[^>]*>\s*<h3 class="card-title">Built by someone who has led software teams[\s\S]*?<\/article>/g, '')
       .replace(/### Built by someone who has led software teams[\s\S]*?(?=\n## )/g, '')
       .replace(/<section id="testimonials"[\s\S]*?<\/section>/g, '')
