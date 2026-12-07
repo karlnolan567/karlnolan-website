@@ -68,9 +68,14 @@ describe('public-offer repositioning', () => {
     assert.doesNotMatch(home, /Working in Limerick/);
     assert.doesNotMatch(home, /Mid-West/);
     assert.doesNotMatch(home, /Agents &amp; Automation/);
-    assert.match(read('partials/footer.html'), /Limerick city/);
     assert.doesNotMatch(read('index.html').replace(/"streetAddress".*/, ''), /Dooradoyle/);
-    assert.doesNotMatch(read('partials/footer.html'), /Dooradoyle/);
+    const footer = read('partials/footer.html');
+    assert.match(
+      footer,
+      /Bespoke AI Engineering is a trading name of Bespoke Core AI Engineering Limited\. Registered in Ireland, CRO 820893\. Registered office: Glencairin, 3 Heather Grove, Dooradoyle, Limerick, V94 N5RC\. VAT IE4761956DH\./
+    );
+    assert.match(footer, /© 2026 Bespoke Core AI Engineering Limited/);
+    assert.doesNotMatch(footer, /All Rights Reserved/);
   });
 
   it('leads the hero with the buyer pain and one primary CTA', () => {

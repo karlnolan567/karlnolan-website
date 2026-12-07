@@ -2798,7 +2798,7 @@ a.pattern-more-card {
 
 .footer-place {
   margin: 1.5rem auto 0;
-  max-width: 36rem;
+  max-width: 46rem;
   text-align: center;
   color: var(--color-text-dim);
   font-weight: 300;
@@ -2929,9 +2929,23 @@ a.pattern-more-card {
   margin: 0;
 }
 
+@media (max-width: 767px) {
+  .footer-copy {
+    max-width: calc(100% - 7rem);
+    margin-inline: auto;
+  }
+}
+
 @media (min-width: 768px) {
   .footer-copy {
     text-align: right;
+  }
+}
+
+/* The chat launcher sits over the bottom-right corner until the page is wider than the container. */
+@media (min-width: 768px) and (max-width: 1440px) {
+  .footer-copy {
+    padding-right: 4rem;
   }
 }
 

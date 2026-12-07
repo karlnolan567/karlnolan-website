@@ -38,7 +38,7 @@
       '<img class="chat-embed__toggle-icon" src="images/logo-icon.png" alt="" width="28" height="28">' +
       '<span class="chat-embed__badge" hidden aria-hidden="true">1</span>' +
     '</button>' +
-    '<section id="bcai-chat-embed-panel" class="chat-embed__panel" hidden aria-label="Bespoke AI Assistant">' +
+    '<section id="bcai-chat-embed-panel" class="chat-embed__panel" hidden aria-label="Bespoke AI Engineering Assistant">' +
       '<div class="chat-embed__chrome">' +
         '<button type="button" class="chat-embed__close" aria-label="Close chat">' +
           '<i class="fa-solid fa-xmark" aria-hidden="true"></i>' +
@@ -52,7 +52,7 @@
           '<button type="button" class="chat-embed__gate-cancel btn btn-secondary">Cancel</button>' +
         '</div>' +
       '</div>' +
-      '<iframe class="chat-embed__frame" title="Bespoke AI Assistant" hidden loading="lazy" referrerpolicy="no-referrer-when-downgrade" allow="clipboard-write"></iframe>' +
+      '<iframe class="chat-embed__frame" title="Bespoke AI Engineering Assistant" hidden loading="lazy" referrerpolicy="no-referrer-when-downgrade" allow="clipboard-write"></iframe>' +
     '</section>';
 
   document.body.appendChild(root);
